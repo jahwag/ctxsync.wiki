@@ -22,17 +22,17 @@ ClaudeSync is a command-line interface (CLI) application that bridges the gap be
 New to ClaudeSync? Here's how to get started:
 
 1. Check out our [Installation Guide](installation-guide) to set up ClaudeSync on your system.
-2. Follow the [First-time Setup](link-to-first-time-setup) instructions to configure ClaudeSync with your Claude.ai account.
-3. Learn the basics with our [Usage Guide](link-to-usage-guide) to start syncing your files.
+2. Follow the [First-time Setup](first-time-setup) instructions to configure ClaudeSync with your Claude.ai account.
+3. Learn the basics with our [Usage Guide](usage-guide) to start syncing your files.
 
 ## Need Help?
 
-- If you encounter any issues, visit our [Troubleshooting](link-to-troubleshooting) page.
-- For commonly asked questions, check out our [FAQs](link-to-faqs).
-- Can't find what you're looking for? [Get in touch with our community](link-to-community-support).
+- If you encounter any issues, visit our [Troubleshooting](troubleshooting) page.
+- For commonly asked questions, check out our [FAQs](faqs).
+- Can't find what you're looking for? [Get in touch with our community](community-support).
 
 ## Contributing
 
-ClaudeSync is an open-source project, and we welcome contributions! If you're interested in helping improve ClaudeSync, please see our [Contributing Guidelines](link-to-contributing-guidelines).
+ClaudeSync is an open-source project, and we welcome contributions! If you're interested in helping improve ClaudeSync, please see our [Contributing Guidelines](https://github.com/jahwag/claudesync/blob/main/CONTRIBUTORS.md).
 
 Thank you for choosing ClaudeSync. We're excited to help you enhance your workflow with Claude.ai!
