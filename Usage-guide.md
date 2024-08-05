@@ -106,4 +106,4 @@ temp/
 secrets.txt
 ```
 
-For more detailed configuration options, see our [Advanced Configuration](link-to-advanced-configuration) guide.
+For more detailed configuration options, see our [Advanced features](advanced-features) guide.
