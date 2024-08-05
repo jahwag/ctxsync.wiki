@@ -21,7 +21,7 @@ ClaudeSync is a command-line interface (CLI) application that bridges the gap be
 
 New to ClaudeSync? Here's how to get started:
 
-1. Check out our [Installation Guide](link-to-installation-guide) to set up ClaudeSync on your system.
+1. Check out our [Installation Guide](installation-guide) to set up ClaudeSync on your system.
 2. Follow the [First-time Setup](link-to-first-time-setup) instructions to configure ClaudeSync with your Claude.ai account.
 3. Learn the basics with our [Usage Guide](link-to-usage-guide) to start syncing your files.
 
