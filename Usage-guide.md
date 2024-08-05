@@ -1,93 +1,45 @@
-# Basic Usage
+# ClaudeSync Quick Reference
 
-## Logging In
+### Commands
 
-Log in to your Claude.ai account:
-```
-claudesync api login claude.ai
-```
-Follow the prompts to enter your credentials.
+| Task                | Command                                      |
+|---------------------|----------------------------------------------|
+| **Login**           | `claudesync api login claude.ai`             |
+| **Select Org**      | `claudesync organization select`             |
+| **Select Project**  | `claudesync project select`                  |
+| **Create Project**  | `claudesync project create`                  |
+| **Sync Files**      | `claudesync sync`                            |
+| **Check Status**    | `claudesync status`                          |
+| **List Files**      | `claudesync ls`                              |
 
-## Selecting an Organization
+For more, see [Advanced Features](link-to-advanced-features).
 
-Select your desired organization:
-```
-claudesync organization select
-```
+### Configuration
 
-## Selecting or Creating a Project
+| Task                      | Command                                |
+|---------------------------|----------------------------------------|
+| **View Config**           | `claudesync config ls`                 |
+| **Set Config**            | `claudesync config set <key> <value>`  |
+| **Get Config**            | `claudesync config get <key>`          |
 
-Choose or create a project:
-```
-claudesync project select
-```
-or
-```
-claudesync project create
-```
+**Key Options:**
+- `upload_delay` (seconds)
+- `max_file_size` (bytes)
+- `two_way_sync` (true/false)
 
-## Syncing Files
-
-Sync files:
-```
-claudesync sync
-```
-
-## Viewing Sync Status
-
-Check sync status:
-```
-claudesync status
-```
-
-## Listing Remote Files
-
-List files in your Claude.ai project:
-```
-claudesync ls
-```
-
-For advanced options, see [Advanced Features](link-to-advanced-features).
-
-# Configuration
-
-## Global Configuration
-
-View current configuration:
-```
-claudesync config ls
-```
-
-Set a configuration value:
-```
-claudesync config set <key> <value>
-```
-
-Get a specific configuration value:
-```
-claudesync config get <key>
-```
-
-### Important Configuration Options
-
-- `upload_delay`: Delay between file uploads (in seconds)
-- `max_file_size`: Maximum file size for syncing (in bytes)
-- `two_way_sync`: Enable/disable two-way sync (true/false)
-
-Example:
+**Example:**
 ```
 claudesync config set upload_delay 0.5
 ```
 
-## Custom Ignore Rules
+### Ignore Rules
+Create a `.claudeignore` file to specify files/patterns to ignore (similar to `.gitignore`).
 
-Use a `.claudeignore` file to specify files/patterns to ignore. Syntax is similar to `.gitignore`.
-
-Example `.claudeignore`:
+**Example `.claudeignore`:**
 ```
 *.log
 temp/
 secrets.txt
 ```
 
-For detailed configuration options, see [Advanced Features](advanced-features).
+For more, see [Advanced Features](advanced-features).
