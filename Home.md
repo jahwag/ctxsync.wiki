@@ -33,6 +33,6 @@ New to ClaudeSync? Here's how to get started:
 
 ## Contributing
 
-ClaudeSync is an open-source project, and we welcome contributions! If you're interested in helping improve ClaudeSync, please see our [Contributing Guidelines](https://github.com/jahwag/claudesync/blob/main/CONTRIBUTORS.md).
+ClaudeSync is an open-source project, and we welcome contributions! If you're interested in helping improve ClaudeSync, please see our [Contributing Guidelines](https://github.com/jahwag/claudesync/blob/main/CONTRIBUTING.md).
 
 Thank you for choosing ClaudeSync. We're excited to help you enhance your workflow with Claude.ai!
