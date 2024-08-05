@@ -28,7 +28,7 @@ New to ClaudeSync? Here's how to get started:
 ## Need Help?
 
 - If you encounter any issues, visit our [Troubleshooting](troubleshooting) page.
-- For commonly asked questions, check out our [FAQs](faqs).
+- For commonly asked questions, check out our [FAQ](faq) page.
 - Can't find what you're looking for? [Get in touch with our community](community-support).
 
 ## Contributing
