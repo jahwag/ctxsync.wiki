@@ -22,7 +22,7 @@ ClaudeSync is a command-line interface (CLI) application that bridges the gap be
 New to ClaudeSync? Here's how to get started:
 
 1. Check out our [Installation Guide](installation-guide) to set up ClaudeSync on your system.
-2. Learn the basics with our [Usage Guide](usage-guide) to start syncing your files.
+2. Learn the basics with our [Quick reference](quick-reference) to start syncing your files.
 
 ## Need Help?
 
