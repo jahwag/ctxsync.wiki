@@ -1,7 +1,3 @@
-Certainly! Here's the updated Troubleshooting page, including information about WinError:
-
----
-
 # Troubleshooting
 
 ## Common Issues and Solutions
