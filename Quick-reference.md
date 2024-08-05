@@ -1,6 +1,3 @@
-Here's the merged markdown:
-
-```markdown
 # Quick reference
 
 ### CLI Commands
@@ -16,8 +13,7 @@ Here's the merged markdown:
 | **Check Status**   | `claudesync status`                           |
 | **List Files**     | `claudesync ls`                               |
 | **Config**         | `claudesync config <subcommand>`              |
-
-For advanced options, see [Advanced Features](link-to-advanced-features).
+| **Schedule Sync**  | `claudesync schedule`                         |
 
 ### Configuration
 
@@ -36,10 +32,23 @@ For advanced options, see [Advanced Features](link-to-advanced-features).
 - `max_file_size`: Max file size (bytes)
 - `two_way_sync`: Enable/disable (true/false)
 
-**Example:**
+**Examples:**
 ```
 claudesync config set upload_delay 0.5
+claudesync config set two_way_sync true
 ```
+
+Note: Two-way sync is experimental. Use with caution as it may lead to conflicts.
+
+### Scheduled Syncing
+
+Set up automatic syncing at regular intervals:
+
+```
+claudesync schedule
+```
+
+Follow the prompts to set your desired sync frequency.
 
 ### Ignore Rules
 
@@ -50,29 +59,4 @@ Create a `.claudeignore` file to specify files/patterns to ignore (similar to `.
 *.log
 temp/
 secrets.txt
-```
-
-For more, see [Advanced Features](advanced-features).
-
-# Advanced features
-
-## Two-way Sync (Experimental)
-
-Enable two-way synchronization to reflect changes made on Claude.ai in your local files:
-
-```
-claudesync config set two_way_sync true
-```
-
-Note: Use with caution as it may lead to conflicts.
-
-## Scheduled Syncing
-
-Set up automatic syncing at regular intervals:
-
-```
-claudesync schedule
-```
-
-Follow the prompts to set your desired sync frequency.
 ```
