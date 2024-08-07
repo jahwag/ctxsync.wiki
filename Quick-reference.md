@@ -30,7 +30,7 @@
 - `local_path`: Local sync directory path
 - `upload_delay`: Delay between uploads (seconds)
 - `max_file_size`: Max file size (bytes)
-- `two_way_sync`: Enable/disable (true/false)
+- `two_way_sync`: Enable/disable (true/false). **NOTE: Experimental feature.**
 
 **Examples:**
 ```
