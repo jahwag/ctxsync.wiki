@@ -3,7 +3,7 @@
 ClaudeSync can be installed on Windows, macOS, and Linux. Follow the instructions for your operating system below.
 
 ## Prerequisites
-- Python 3.7 or higher
+- [Python 3.11.3](https://www.python.org/downloads/release/python-3113/)
 - pip (Python package installer)
 
 ## Windows
@@ -26,7 +26,7 @@ ClaudeSync can be installed on Windows, macOS, and Linux. Follow the instruction
 2. Install Python and Git:
    - In the same PowerShell window (running as administrator), enter:
      ```
-     choco install git python3 -y
+     choco install git python3 -y --version=3.11.3
      ```
    - Wait for the installation to complete.
 
