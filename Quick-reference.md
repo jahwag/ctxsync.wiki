@@ -1,5 +1,3 @@
-Based on the provided code and the existing wiki page, I'll update the Quick Reference section to include new features and commands. Here's the updated version:
-
 # Quick reference
 ### CLI Commands
 | Task                  | Command                                       |
@@ -96,5 +94,3 @@ claudesync chat create --name "New Chat" --project <project_uuid>
 claudesync chat send "Hello, Claude!" --chat <chat_uuid>
 claudesync chat sync
 ```
-
-This updated quick reference includes the new features and commands related to submodules, chat management, and file categories. It also includes additional configuration options and provides more examples of usage.
