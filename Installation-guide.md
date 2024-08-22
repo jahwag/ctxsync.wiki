@@ -3,7 +3,8 @@
 ClaudeSync can be installed on Windows, macOS, and Linux. Follow the instructions for your operating system below.
 
 ## Prerequisites
-- [Python 3.11.3](https://www.python.org/downloads/release/python-3113/)
+
+- Python (latest version recommended, 3.12.5 or newer at the time of writing)
 - pip (Python package installer)
 
 ## Windows
@@ -26,7 +27,7 @@ ClaudeSync can be installed on Windows, macOS, and Linux. Follow the instruction
 2. Install Python and Git:
    - In the same PowerShell window (running as administrator), enter:
      ```
-     choco install git python3 -y --version=3.11.3
+     choco install git python3 -y
      ```
    - Wait for the installation to complete.
 
@@ -52,13 +53,15 @@ ClaudeSync can be installed on Windows, macOS, and Linux. Follow the instruction
    - Follow the on-screen instructions to complete the login process.
 
 ## macOS
+
 1. Open Terminal.
 2. Run the following command:
    ```
-   pip3 install claudesync
+   pipx install claudesync
    ```
 
 ## Linux
+
 1. Open your terminal.
 2. Run the following command:
    ```
@@ -66,6 +69,7 @@ ClaudeSync can be installed on Windows, macOS, and Linux. Follow the instruction
    ```
 
 ## Verifying Installation
+
 To verify that ClaudeSync has been installed correctly, run:
 ```
 claudesync --version
@@ -73,6 +77,7 @@ claudesync --version
 This should display the version number of ClaudeSync.
 
 ## Updating ClaudeSync
+
 To update to the latest version, run:
 ```
 pip install --upgrade claudesync
