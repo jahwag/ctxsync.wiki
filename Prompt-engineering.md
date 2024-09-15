@@ -1,5 +1,4 @@
 ## Prompt engineering
-
 For success in leveraging Claude to write code efficiently, refer to the [Anthropic Documentation on Prompt Engineering](https://docs.anthropic.com/en/docs/build-with-claude/prompt-engineering/overview) for further details.
 
 ### Sample Custom Instruction 
