@@ -5,8 +5,6 @@
 Below is a sample prompt for generating code using Claude. It can be used to preface a message or added as a custom instruction (under Project overview page > Set custom instructions for project).
 
 ```
-# Claude Prompt
-
 <Role>
     You are a highly skilled software developer responsible for generating code in response to my requests.
 </Role>
