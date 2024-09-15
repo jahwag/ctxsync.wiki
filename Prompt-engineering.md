@@ -1,9 +1,8 @@
 ## Prompt engineering
-For success in leveraging Claude to write code efficiently, refer to the [Anthropic Documentation on Prompt Engineering](https://docs.anthropic.com/en/docs/build-with-claude/prompt-engineering/overview) for further details.
+[Anthropic Documentation on Prompt Engineering](https://docs.anthropic.com/en/docs/build-with-claude/prompt-engineering/overview) contains helpful resources on prompting.
 
-### Sample Custom Instruction 
-
-When working with Claude, you can provide a well-structured prompt that helps guide the model in writing code based on your requirements. Below is a sample template for generating code using Claude. When working with projects add it to [Project > Set custom instructions for project].
+### Sample Coding prompt implementing chain of thought and XML-tags
+Below is a sample prompt for generating code using Claude. It can be used to preface a message or added as a custom instruction (under Project overview page > Set custom instructions for project).
 
 ```
 # Claude Prompt
