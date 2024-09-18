@@ -54,10 +54,14 @@ Here's the updated quick reference for ClaudeSync:
 ```
 claudesync config set upload_delay 0.5
 claudesync config set two_way_sync true
-claudesync config set prune_remote_files true
 ```
 
 Note: Two-way sync is experimental. Use with caution as it may lead to conflicts.
+
+### Pruning remote
+Toggle pruning (deletion) of remote files not present locally:
+
+`claudesync config set prune_remote_files true`
 
 ### Scheduled Syncing
 Set up automatic syncing at regular intervals:
