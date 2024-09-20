@@ -6,6 +6,7 @@ ClaudeSync can be installed on Windows, macOS, and Linux. Follow the instruction
 
 - Python (latest version recommended, 3.12.5 or newer at the time of writing)
 - pip (Python package installer)
+- openssl
 
 ## Windows
 
@@ -27,7 +28,7 @@ ClaudeSync can be installed on Windows, macOS, and Linux. Follow the instruction
 2. Install Python and Git:
    - In the same PowerShell window (running as administrator), enter:
      ```
-     choco install git python3 -y
+     choco install git python3 openssl -y
      ```
    - Wait for the installation to complete.
 
