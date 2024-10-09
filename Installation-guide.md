@@ -49,7 +49,7 @@ ClaudeSync can be installed on Windows, macOS, and Linux. Follow the instruction
 5. Log in to ClaudeSync:
    - In Git Bash, enter:
      ```
-     claudesync api login claude.ai-curl
+     claudesync auth login
      ```
    - Follow the on-screen instructions to complete the login process.
 
