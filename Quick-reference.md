@@ -14,7 +14,7 @@ Here's the updated quick reference for ClaudeSync:
 | **List Projects**     | `claudesync project ls [-a]`                  |
 | **Archive Project**   | `claudesync project archive`                  |
 | **Sync Files**        | `claudesync push [--category <name>] [--uberproject]` |
-| **List Files**        | `claudesync file ls`                          |
+| **List Files**        | `claudesync project file ls`                          |
 | **Config**            | `claudesync config <subcommand>`              |
 | **Schedule Sync**     | `claudesync sync schedule`                    |
 | **List Submodules**   | `claudesync submodule ls`                     |
