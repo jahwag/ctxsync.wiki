@@ -4,7 +4,7 @@ Here's the updated quick reference for ClaudeSync:
 ### CLI Commands
 | Task                  | Command                                       |
 |-----------------------|-----------------------------------------------|
-| **Login**             | `claudesync auth login [--provider <provider>]` |
+| **Login**             | `claudesync auth login [--provider <provider>] [--session-key <sessionkey>] [--auto-approve]` |
 | **Logout**            | `claudesync auth logout`                      |
 | **List Auth**         | `claudesync auth ls`                          |
 | **Select Org**        | `claudesync organization set`                 |
